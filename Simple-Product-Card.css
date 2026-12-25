@@ -1,0 +1,22 @@
+div{
+   width: 250px;
+   padding: 15px;
+   border-radius: 10px;
+   margin: auto;
+   border: 5px solid black;
+}
+.price{
+   display: inline;
+   border : none;
+   margin: 30px;
+}
+button{
+  display: inline-block;
+  background-color: blue;
+  color: aliceblue;
+  text-align: center;
+  height: 30px;
+}
+img{
+   width: 240px;
+}

@@ -1,0 +1,25 @@
+h1{
+   text-align: center;
+}
+div{
+   width: 250px;
+   padding: 15px;
+   border-radius: 10px;
+   margin: auto;
+   border: 5px solid black;
+}
+#sp{
+   color: blue;
+}
+.price{
+   display: inline;
+   border : none;
+   margin: 30px;
+}
+button{
+  display: inline-block;
+  background-color: blue;
+  color: aliceblue;
+  text-align: center;
+  height: 30px;
+}
